@@ -1,3 +1,13 @@
+# [2.0.0](https://github.com/kangyoussef98-collab/Collaborative-Tooling-Nodejs-assignement/compare/v1.1.0...v2.0.0) (2026-11-30)
+
+
+* feat(api)!: introduce v2 breaking API structure ([a0f5083](https://github.com/kangyoussef98-collab/Collaborative-Tooling-Nodejs-assignement/commit/a0f5083366f4a076a5e7d0692fccb7cae251cbef))
+
+
+### BREAKING CHANGES
+
+* API responses now follow v2 envelope format
+
 # [1.1.0](https://github.com/kangyoussef98-collab/Collaborative-Tooling-Nodejs-assignement/compare/v1.0.1...v1.1.0) (2026-11-30)
 
 
