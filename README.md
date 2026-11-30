@@ -36,3 +36,5 @@ Minimal CRUD REST API built with Express and Mongoose, demonstrating Git Flow br
 - DELETE /:id - Delete item by ID
 
 - Health & environment check verified
+
+- Added semantic-release automated changelog
