@@ -34,3 +34,5 @@ Minimal CRUD REST API built with Express and Mongoose, demonstrating Git Flow br
 - GET /:id - Get item by ID
 - PUT /:id - Update item by ID
 - DELETE /:id - Delete item by ID
+
+- Health & environment check verified
