@@ -38,3 +38,5 @@ Minimal CRUD REST API built with Express and Mongoose, demonstrating Git Flow br
 - Health & environment check verified
 
 - Added semantic-release automated changelog
+
+- Major v2 API contract notes
