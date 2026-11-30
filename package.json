@@ -1,6 +1,6 @@
 {
   "name": "collaborative-tooling-nodejs-assignement",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Multi-environment Node.js and MongoDB CRUD app following Git Flow",
   "main": "src/app.js",
   "scripts": {
